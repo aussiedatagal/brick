@@ -2708,7 +2708,7 @@
     "s": "Build-a-Mini-2021",
     "n": "2021 Build-A-Minifigure Station Exclusive Parts",
     "y": 2021,
-    "p": 30,
+    "p": 32,
     "t": "Database Sets"
   },
   {
@@ -2722,7 +2722,7 @@
     "s": "Build-a-Mini-2022",
     "n": "2022 Build-A-Minifigure Station Exclusive Parts",
     "y": 2022,
-    "p": 55,
+    "p": 76,
     "t": "Database Sets"
   },
   {
@@ -2756,7 +2756,7 @@
     "s": "Build-a-Mini-2023",
     "n": "2023 Build-A-Minifigure Station Exclusive Parts",
     "y": 2023,
-    "p": 42,
+    "p": 43,
     "t": "Database Sets"
   },
   {
@@ -2835,7 +2835,7 @@
     "s": "Build-a-Mini-2025",
     "n": "2025 Build-A-Minifigure Station Exclusive Parts",
     "y": 2025,
-    "p": 71,
+    "p": 81,
     "t": "Database Sets"
   },
   {
@@ -2862,7 +2862,7 @@
     "s": "Build-a-Mini-2026",
     "n": "2026 Build-A-Minifigure Station Exclusive Parts",
     "y": 2026,
-    "p": 69,
+    "p": 98,
     "t": "Database Sets"
   },
   {
@@ -3386,13 +3386,6 @@
     "s": "K3731-1",
     "n": "3D Pumpkin Pack Kit",
     "y": 2000,
-    "t": "Halloween"
-  },
-  {
-    "s": "llca12-1",
-    "n": "3D Witch",
-    "y": 2004,
-    "p": 103,
     "t": "Halloween"
   },
   {
@@ -4408,7 +4401,7 @@
     "s": "EG00018-1",
     "n": "6 x Santa",
     "y": 2024,
-    "p": 18,
+    "p": 30,
     "t": "Christmas"
   },
   {
@@ -5293,7 +5286,7 @@
     "s": "75404-1",
     "n": "Acclamator-Class Assault Ship",
     "y": 2025,
-    "p": 450,
+    "p": 452,
     "t": "Star Wars"
   },
   {
