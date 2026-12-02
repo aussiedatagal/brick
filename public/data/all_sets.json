@@ -7901,7 +7901,7 @@
     "n": "Alpine",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "10325-1",
@@ -10990,7 +10990,7 @@
     "n": "Aston Martin",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "77245-1",
@@ -16203,6 +16203,12 @@
     "t": "Key Chain"
   },
   {
+    "s": "854235-1",
+    "n": "Batman Key Chain",
+    "y": 2023,
+    "t": "Key Chain"
+  },
+  {
     "s": "5002915-1",
     "n": "Batman Key Light",
     "y": 2014,
@@ -16224,12 +16230,6 @@
     "s": "LGLKE92-1",
     "n": "Batman Key Light",
     "y": 2018,
-    "t": "Key Chain"
-  },
-  {
-    "s": "854235-1",
-    "n": "Batman Keyring",
-    "y": 2023,
     "t": "Key Chain"
   },
   {
@@ -53934,7 +53934,7 @@
     "n": "F1 ACADEMY",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "77258-1",
@@ -53954,37 +53954,37 @@
     "n": "F1 Car",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
-  },
-  {
-    "s": "71049-13",
-    "n": "F1 Collectible Race Car - Complete - All Sets",
-    "y": 2025,
-    "t": "Formula 1"
-  },
-  {
-    "s": "71049-0",
-    "n": "F1 Collectible Race Car - Random Box",
-    "y": 2025,
-    "t": "Formula 1"
-  },
-  {
-    "s": "71049-14",
-    "n": "F1 Collectible Race Car - Sealed Box",
-    "y": 2025,
-    "t": "Formula 1"
-  },
-  {
-    "s": "71049-15",
-    "n": "F1 Collectible Race Car - Tower Box",
-    "y": 2025,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "66796-1",
-    "n": "F1 Collectible Race Car 6-Pack",
+    "n": "F1 Collectible Race Car Series 1 - 6 Pack",
     "y": 2025,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
+  },
+  {
+    "s": "71049-13",
+    "n": "F1 Collectible Race Car Series 1 - Complete - All Sets",
+    "y": 2025,
+    "t": "Formula 1 Series 1"
+  },
+  {
+    "s": "71049-0",
+    "n": "F1 Collectible Race Car Series 1 - Random Box",
+    "y": 2025,
+    "t": "Formula 1 Series 1"
+  },
+  {
+    "s": "71049-14",
+    "n": "F1 Collectible Race Car Series 1 - Sealed Box",
+    "y": 2025,
+    "t": "Formula 1 Series 1"
+  },
+  {
+    "s": "71049-15",
+    "n": "F1 Collectible Race Car Series 1 - Tower Box",
+    "y": 2025,
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "60493-1",
@@ -55583,7 +55583,7 @@
     "n": "Ferrari",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "30190-1",
@@ -68055,7 +68055,7 @@
     "n": "Haas",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "71024-13",
@@ -95179,7 +95179,7 @@
     "n": "McLaren",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "75880-1",
@@ -96032,7 +96032,7 @@
     "n": "Mercedes-AMG",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "76909-1",
@@ -126326,7 +126326,7 @@
     "n": "RB20",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "2949-1",
@@ -132423,7 +132423,7 @@
     "n": "Sauber",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "6939-1",
@@ -165834,7 +165834,7 @@
     "s": "744-1",
     "n": "Universal Building Set",
     "y": 1980,
-    "p": 553,
+    "p": 555,
     "t": "Universal Building Set"
   },
   {
@@ -166897,7 +166897,7 @@
     "n": "VCARB",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "6877-1",
@@ -170705,7 +170705,7 @@
     "n": "Williams",
     "y": 2025,
     "p": 29,
-    "t": "Formula 1"
+    "t": "Formula 1 Series 1"
   },
   {
     "s": "8461-1",
